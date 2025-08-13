@@ -1,0 +1,48 @@
+{
+  "name": "crypto-telegram-monitor",
+  "version": "1.0.0",
+  "description": "Enterprise-grade Telegram bot for cryptocurrency price monitoring with CoinMarketCap API integration",
+  "main": "crypto-monitor.js",
+  "scripts": {
+    "start": "node crypto-monitor.js",
+    "dev": "nodemon crypto-monitor.js",
+    "pm2:start": "pm2 start ecosystem.config.js",
+    "pm2:stop": "pm2 stop crypto-monitor",
+    "pm2:restart": "pm2 restart crypto-monitor",
+    "pm2:delete": "pm2 delete crypto-monitor",
+    "pm2:logs": "pm2 logs crypto-monitor"
+  },
+  "keywords": [
+    "cryptocurrency",
+    "telegram",
+    "bot",
+    "price-monitoring",
+    "coinmarketcap",
+    "bitcoin",
+    "altcoins",
+    "alerts",
+    "notifications"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0",
+    "axios": "^1.6.2",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2",
+    "pm2": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/crypto-telegram-monitor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/crypto-telegram-monitor/issues"
+  },
+  "homepage": "https://github.com/your-username/crypto-telegram-monitor#readme"
+}
